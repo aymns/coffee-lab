@@ -64,6 +64,16 @@ export function Hero() {
           </div>
         </motion.div>
 
+        {/* Added H1 element with required styling */}
+        <h1 style={{
+          backgroundColor: 'green',
+          color: 'red',
+          textAlign: 'center',
+          margin: '0 auto'
+        }}>
+          Hello world
+        </h1>
+
         <motion.h1 
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
