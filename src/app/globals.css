@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100;300;500;700&family=Manrope:wght@200;300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --mocha-base: #966b4d;
+  --mocha-base-2: #8b5c3d;
+  --mocha-accent: #c2916b;
+  --mocha-accent-dark: #966b4d;
+  --coffee-primary: #6F4E37;
+  --coffee-secondary: #4B3621;
+  --coffee-accent: #8B5E3C;
+  --coffee-highlight: #C19A7C;
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: #000000;
+      --foreground: #fafafa;
+      --mocha-base: #966b4d;
+      --mocha-base-2: #8b5c3d;
+      --mocha-accent: #c2916b;
+      --mocha-accent-dark: #966b4d;
+      --coffee-primary: #6F4E37;
+      --coffee-secondary: #4B3621;
+      --coffee-accent: #8B5E3C;
+      --coffee-highlight: #C19A7C;
+    }
+  }
+
+  @media (prefers-color-scheme: light) {
+    :root {
+      --background: #fafafa;
+      --foreground: #1a1a1a;
+      --mocha-base: #6f4e37;
+      --mocha-base-2: #5a3f28;
+      --mocha-accent: #4b3621;
+      --mocha-accent-dark: #3d2a19;
+      --coffee-primary: #4B3621;
+      --coffee-secondary: #2d1f12;
+      --coffee-accent: #6F4E37;
+      --coffee-highlight: #8B5E3C;
+    }
+  }
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  font-family: var(--font-manrope), var(--font-anek);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-manrope), 'Manrope', 'Anek Devanagari', sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-manrope), 'Manrope', 'Anek Devanagari', sans-serif;
+    background: var(--background);
+    color: var(--foreground);
+  }
+}
+
+/* Custom Font Face for Mocha */
+@font-face {
+  font-family: 'Mocha';
+  src: url('./fonts/Mocha-Regular.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Mocha';
+  src: url('./fonts/Mocha-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Utility Classes */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection Color */
+::selection {
+  background: var(--coffee-primary);
+  color: var(--coffee-secondary);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 13px;
+  height: 13px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+  border-left: 1px solid;
+  border-image: var(--mocha-highlight) var(--mocha-base);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--coffee-highlight);
+  border: 1px solid var(--mocha-base);
+}
+
+/* Animation Keyframes */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.05);
+  }
+}
+
+/* Component-specific animations */
+.animation-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animation-pulse {
+  animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animation-glow {
+  animation: glow 4s ease-in-out infinite;
+}
+
+/* Custom Button Styles */
+.button-primary {
+  @apply 
+    relative
+    inline-flex
+    items-center
+    justify-center
+    px-8
+    py-4
+    bg-transparent
+    border
+    border-[#966b4d]/30
+    hover:bg-[#966b4d]/5
+    hover:border-[#966b4d]
+    hover:shadow-emerald-900/20
+    transition-all
+    duration-500
+    rounded-sm
+    cursor-pointer;
+}
+
+.button-secondary {
+  @apply 
+    relative
+    inline-flex
+    items-center
+    justify-center
+    px-6
+    py-3
+    bg-transparent
+    border
+    border-white/10
+    hover:bg-white
+    hover:text-black
+    transition-all
+    duration-300
+    rounded-sm
+    cursor-pointer
+    text-sm
+    font-track-2;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+}

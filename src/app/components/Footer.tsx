@@ -17,8 +17,8 @@ export function Footer() {
             <div className="flex items-center gap-4 mb-12">
               <FlaskConical className="w-10 h-10 text-[#c2916b]" />
               <div className="flex flex-col">
-                <span className="text-3xl font-light tracking-[0.3em] uppercase text-white leading-none">Coffee<span className="font-black">Lab</span></span>
-                <span className="text-[10px] font-mono tracking-[0.5em] text-zinc-500 uppercase mt-2 font-black">Molecular Roastery // STATION_772</span>
+                <span className="text-3xl font-light tracking-[0.3em] uppercase text-white leading-none">Mocha<span className="font-black">Labs</span></span>
+                <span className="text-[10px] font-mono tracking-[0.5em] text-zinc-500 uppercase mt-2 font-black">Decentralised Coffee Collective // STATION_772</span>
               </div>
             </div>
             <p className="text-zinc-400 max-w-sm mb-14 text-lg leading-relaxed font-light">
@@ -76,7 +76,7 @@ export function Footer() {
 
         <div className="pt-20 border-t border-zinc-900 flex flex-col md:flex-row justify-between items-center gap-12">
           <div className="flex flex-col md:flex-row gap-10 items-center">
-            <span className="text-[10px] uppercase tracking-[0.4em] text-zinc-800 font-mono font-black">© 2026 COFFEE_LAB_SYSTEMS // ALL_RIGHTS_RESERVED</span>
+            <span className="text-[10px] uppercase tracking-[0.4em] text-zinc-800 font-mono font-black">© 2026 MOCHA_LABS_SYSTEMS // ALL_RIGHTS_RESERVED</span>
             <div className="flex gap-10 text-[10px] uppercase tracking-[0.4em] text-zinc-900 font-mono font-black">
               <a href="#" className="hover:text-zinc-600 transition-colors">PRIVACY_PROTOCOL</a>
               <a href="#" className="hover:text-zinc-600 transition-colors">LEGAL_OVERRIDE</a>
